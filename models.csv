@@ -22,8 +22,10 @@ Clicker,KLIK5U,remote,,,yes,Billion Code; Security+; Security+ 2.0,310; 315; 390
 Craftsman,CMX161,remote,,1,,,,,,current,,3V CR2032,,cg-prog-overview; cg-battery,2026-10-14
 Craftsman,CMX348,keypad,,,,,,,,,,9V alkaline,,cg-keypad-battery,2026-10-14
 Craftsman,CMX363,remote,,3,,,,,,current,,3V CR2032,,cg-prog-overview; cg-battery,2026-10-14
+Genie,ACSCTG-UNIV2,remote,,2,yes,,,,,current,,3V CR2032,,genie-univ2; genie-univ2-chart,2026-12-07
 Genie,G1T,remote,,1,,Intellicode,,,,current,,,,genie-programming; genie-intellicode,2026-10-14
 Genie,G3T,remote,,3,,Intellicode,,,,current,,,,genie-programming; genie-intellicode,2026-10-14
+Genie,GBWCSL2-BX,wall control,,3,,,,,,current,,,,genie-series2; genie-series2-compat; genie-series2-shop,2026-12-07
 Genie,Genie Universal Remote (4-button),remote,,4,yes,,,,,current,,3V CR2032,,genie-programming; genie-intellicode; genie-universal,2026-10-14
 Genie,Genie Universal Wireless Keypad,keypad,,,yes,Intellicode,,,,current,,2 x AAA,,genie-programming; genie-intellicode; genie-universal-keypad,2026-10-14
 Genie,GICT390-1,remote,,,,,,,,discontinued,,,,genie-programming; genie-intellicode,2026-10-14
@@ -60,6 +62,7 @@ LiftMaster,83LM,remote,,1,,Billion Code,390,green,,discontinued,L992U; CHU62,,pr
 LiftMaster,877LM,keypad,,,,Security+ 2.0,310; 315; 390,yellow,,discontinued,,9V alkaline,protocol; frequency_mhz,cg-877; cg-lm-remote-compat; cg-keypad-battery; cg-lm-receiver,2026-10-14
 LiftMaster,877MAX,keypad,,,,Security+ 2.0; Security+; Billion Code,310; 315; 390,yellow; purple; brown; red; orange; green,1993,discontinued,,9V alkaline,protocol; frequency_mhz,cg-877; cg-lm-remote-compat; cg-keypad-battery; cg-940ev-pin,2026-10-14
 LiftMaster,878MAX,keypad,,,,Security+ 2.0,,yellow,,discontinued,,9V alkaline,,cg-878max; cg-keypad-battery; cg-lm-remote-compat; cg-lm-receiver,2026-10-14
+LiftMaster,880LMW,wall control,,,,Security+ 2.0,,yellow,,,,,,cg-880lmw,2026-12-07
 LiftMaster,890MAX,remote,keychain,3,,Security+ 2.0; Security+; Billion Code,310; 315; 390,yellow; purple; brown; red; orange; green,1993,discontinued,L992U; CHU62,3V CR2032,protocol; frequency_mhz,cg-lm-remote-compat; cg-battery; cg-prog-overview; cg-lm-receiver; cg-evmax; cg-890max,2026-10-14
 LiftMaster,890MAXMC,remote,keychain,3,,Security+ 2.0; Security+; Billion Code,310; 315; 390,yellow-mc; yellow; purple; brown; red; orange; green,,discontinued,L992U; CHU62,,protocol; frequency_mhz,cg-lm-remote-compat,2026-10-14
 LiftMaster,891LM,remote,,1,,Security+ 2.0,310; 315; 390,yellow,,discontinued,L992U; CHU62,3V CR2032,protocol; frequency_mhz,cg-lm-remote-compat; cg-battery; cg-lm-receiver,2026-10-14
@@ -93,5 +96,6 @@ myQ,MYQ-G0201,smart hub,,,,,,,,,,,,cg-smart-garage,2026-10-14
 myQ,MYQ-G0301,smart hub,,,,,,,,,,,,cg-smart-garage,2026-10-14
 myQ,VKP1-MYQMC,keypad,,,,Security+ 3.0; Security+ 2.0; Security+; Billion Code,310; 315; 390,white; yellow; purple; brown; orange; red; green,1993,current,,,protocol; frequency_mhz,cg-compat-lm; cg-compat-ch; cg-compat-cr,2026-10-14
 Overhead Door,O3T,remote,,3,,CodeDodger,315; 390,,1995,,,,,od-o3t,2026-10-14
+Overhead Door,OUK,keypad,,,yes,,,,1993,,,,,od-universal-keypad,2026-12-07
 Overhead Door,Overhead Door Universal Remote (4-button),remote,,4,yes,,,,1993,,,3V CR2032,,od-universal; od-universal-faq,2026-10-14
 Overhead Door,Overhead Door Wireless Keypad,keypad,,,,CodeDodger,,,1995,,,,,od-keypad,2026-10-14

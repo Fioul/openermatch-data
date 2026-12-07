@@ -4,15 +4,15 @@ Open data behind [OpenerMatch](https://openermatch.com/), an independent guide t
 
 | File | What it holds | Rows |
 | --- | --- | --- |
-| [models.csv](models.csv) | Remotes, keypads, wall controls, smart hubs and batteries, one row per model: buttons, protocol, radio frequency, learn button colors it works with, the year of the oldest opener it fits, status, replacement, and battery | 96 |
+| [models.csv](models.csv) | Remotes, keypads, wall controls, smart hubs and batteries, one row per model: buttons, protocol, radio frequency, learn button colors it works with, the year of the oldest opener it fits, status, replacement, and battery | 100 |
 | [learn-button-colors.csv](learn-button-colors.csv) | The learn button colors on garage door openers, with the protocol, radio frequency, and years of openers that carry each | 8 |
-| [sources.csv](sources.csv) | The manufacturer pages these facts come from, with the date each was read | 55 |
+| [sources.csv](sources.csv) | The manufacturer pages these facts come from, with the date each was read | 62 |
 
 Brands in `models.csv`: Chamberlain, Clicker, Craftsman, Genie, LiftMaster, Linear, myQ, Overhead Door.
 
 ## Where the facts come from
 
-Every row comes from a help page, product page, or compatibility list that a manufacturer publishes, read between 2026-10-14 and 2026-10-14. The `source_ids` columns point to `sources.csv`, which names each page and the date it was read. The files hold facts only, in our own words and layout: no manufacturer text, images, or logos are copied. Where a value could not be found in a published source, the cell is empty. It is never estimated.
+Every row comes from a help page, product page, or compatibility list that a manufacturer publishes, read between 2026-10-14 and 2026-12-07. The `source_ids` columns point to `sources.csv`, which names each page and the date it was read. The files hold facts only, in our own words and layout: no manufacturer text, images, or logos are copied. Where a value could not be found in a published source, the cell is empty. It is never estimated.
 
 ## How the columns work
 
